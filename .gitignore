@@ -1,0 +1,29 @@
+# Ignore build output
+dist
+dist-ssr
+build
+
+# Dependencies
+node_modules
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.swp
+
+# Tool caches and state
+.netlify
+.vercel
+.turbo
